@@ -1,4 +1,4 @@
-mport os
+import os
 from typing import Dict, Optional
 
 from dotenv import load_dotenv
@@ -15,4 +15,4 @@ def config() -> Dict[str, Optional[str]]:
         "host": os.getenv("host"),  # Или IP-адрес сервера, где расположена БД
         "port": os.getenv("port"),  # Стандартный порт PostgreSQL
         "user": os.getenv("user"),  # Имя пользователя для подключения к БД
-        "password": os.getenv("password"),  # Пароль пользователя
+        "password": os.getenv("password"),}  # Пароль пользователя
